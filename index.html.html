@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Receitas que Vendem — Cozinhe e Lucre</title>
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--accent:#ff7a18;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial; background:linear-gradient(180deg,#071024 0%, #071827 100%); color:#e6eef8; margin:0; line-height:1.5}
+    header{padding:36px 20px; display:flex;align-items:center;gap:18px;}
+    .logo{display:flex;flex-direction:column}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    main{max-width:1100px;margin:18px auto;padding:18px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.7)}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    h2{margin:0;font-size:18px}
+    .recipes{display:grid;gap:12px}
+    .recipe{background:var(--glass);padding:12px;border-radius:10px}
+    .recipe h3{margin:0 0 6px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    .steps{font-size:14px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#ffb562);color:#081021;font-weight:600;text-decoration:none}
+    aside .card small{color:var(--muted)}
+    .tip{background:linear-gradient(90deg,#0b2340, #082235);padding:10px;border-radius:8px;color:var(--muted);font-size:14px}
+    footer{max-width:1100px;margin:18px auto;color:var(--muted);padding:12px}
+    .calculator input{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-top:6px}
+    .price-result{margin-top:10px;font-weight:700}
+    .social-template{background:rgba(255,255,255,0.02);padding:8px;border-radius:8px;font-size:14px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}aside{order:-1}}
+  </style>
+</head>
+<body>
+  <header>
+    <div style="width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,#ffb562,#ff7a18);display:flex;align-items:center;justify-content:center;font-weight:700;color:#081021">COZ</div>
+    <div class="logo">
+      <h1>Receitas que Vendem — Cozinhe e Lucre</h1>
+      <p class="lead">Receitas testadas, dicas de precificação e táticas para vender mais — prontas para imprimir e compartilhar.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section>
+        <div class="card">
+          <div class="section-title"><h2>Como usar esta página</h2><small style="color:var(--muted)">Rápido & prático</small></div>
+          <p class="meta">Escolha uma receita, siga os passos, calcule preço com a calculadora à direita e use os templates para divulgar.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h2>Receitas rentáveis</h2><small class="meta">Quantidade rende, custo estimado e tempo</small></div>
+
+          <div class="recipes">
+            <!-- Recipe 1 -->
+            <article class="recipe">
+              <h3>Brigadeiro Gourmet (16 unidades)</h3>
+              <div class="meta">Custo estimado: R$ 18 • Rendimento: 16 unidades • Tempo: 30 min</div>
+              <div class="steps">
+                <ol>
+                  <li>Ingredientes: 1 lata de leite condensado, 100g chocolate ao leite, 20g manteiga, confeitos.</li>
+                  <li>Em fogo baixo, junte leite condensado, chocolate picado e manteiga. Mexa sem parar até desgrudar da panela (ponto de brigadeiro de enrolar).</li>
+                  <li>Leve à geladeira 30 min. Enrole em bolinhas e passe no granulado. Embale em forminhas.</li>
+                </ol>
+                <p style="margin-top:8px">Dica de venda: oferecer em caixas de 8 e 16 com opções de personalização para festas.</p>
+              </div>
+            </article>
+
+            <!-- Recipe 2 -->
+            <article class="recipe">
+              <h3>Coxinha de Frango Econômica (12 unidades)</h3>
+              <div class="meta">Custo estimado: R$ 22 • Rendimento: 12 • Tempo: 90 min</div>
+              <div class="steps">
+                <ol>
+                  <li>Refogue 300g frango desfiado com cebola, alho e temperos. Reserve.</li>
+                  <li>Massa: 500ml caldo do cozimento, 2 col. sopa manteiga, 250g farinha de trigo. Misture e cozinhe até soltar da panela.</li>
+                  <li>Modele, empane e frite ou asse. Embale individualmente ou em bandejas.</li>
+                </ol>
+                <p class="meta">Sugestão: versão assada reduz custo e agrega valor saudável.</p>
+              </div>
+            </article>
+
+            <!-- Recipe 3 -->
+            <article class="recipe">
+              <h3>Bolo no Pote (Fácil, 8 potes)</h3>
+              <div class="meta">Custo estimado: R$ 26 • Rendimento: 8 potes • Tempo: 60 min</div>
+              <div class="steps">
+                <ol>
+                  <li>Faça um bolo simples (baunilha ou chocolate), corte em cubos.</li>
+                  <li>Prepare creme de confeiteiro ou brigadeiro mole e monte: bolo, creme, bolo, cobertura.</li>
+                  <li>Tampe e decore. Refrigere. Ótimo para delivery e encomendas.</li>
+                </ol>
+                <p>Dica: invista em potes transparentes e etiquetas com logo para aumentar percepção de valor.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h2>Estratégias de venda</h2></div>
+          <ul style="margin:0;padding-left:18px">
+            <li>Ofereça combos (ex.: 1 coxinha + 1 bebida) para aumentar ticket médio.</li>
+            <li>Venda por encomenda para festas — peça 50% de sinal.</li>
+            <li>Use embalagens atraentes e sempre fotografe em boa luz natural.</li>
+            <li>Cadastre-se em apps de entrega e também faça vendas pelo Instagram/WhatsApp.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h2>Templates prontos</h2><small class="meta">Texto para usar no Instagram / WhatsApp</small></div>
+          <div class="social-template">
+            <strong>Post curto — Instagram:</strong>
+            <p>"Quer doces para sua festa? Encomende brigadeiros gourmets — 16 unidades por R$XX. Entrego na sua cidade. ⏰ Prazo: 48h. <em>PM</em> para reservar!"</p>
+            <hr />
+            <strong>Mensagem para WhatsApp (venda direta):</strong>
+            <p>"Olá! Tenho coxinhas assadas (12 un.) por R$XX — faço entrega hoje. Quer reservar?"</p>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><h2>Calculadora de Preço</h2><small class="meta">Defina margem e taxa</small></div>
+          <div class="calculator">
+            <label>Custos (ingredientes + embalagens) — R$ <input id="cost" type="number" value="20" step="0.01" /></label>
+            <label>Horas trabalhadas (valor/hora) — R$ <input id="hours" type="number" value="2" step="0.1" /></label>
+            <label>Valor hora — R$ <input id="hourValue" type="number" value="25" step="0.1" /></label>
+            <label>Margem de lucro desejada (%) — <input id="margin" type="number" value="50" step="1" /></label>
+            <label>Taxas & entrega (%) — <input id="fees" type="number" value="10" step="1" /></label>
+            <button class="btn" id="calc">Calcular preço</button>
+            <p class="price-result" id="result">Preço sugerido: R$ 0,00</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h2>Dicas rápidas</h2></div>
+          <div class="tip">
+            <ul style="margin:0;padding-left:18px">
+              <li>Fotografe com luz natural e fundo neutro.</li>
+              <li>Peça avaliações e mostre depoimentos nas redes.</li>
+              <li>Ofereça provinhas para eventos corporativos.</li>
+              <li>Registre sua marca simples (logo + etiqueta) para agregar valor.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section-title"><h2>Checklist para começar</h2></div>
+          <ol style="margin:0;padding-left:18px">
+            <li>Tirar fotos de produto</li>
+            <li>Definir preço com margem</li>
+            <li>Criar menu / catálogo em PDF</li>
+            <li>Divulgar para 20 contatos e pedir 5 reposts</li>
+          </ol>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="card" style="background:transparent;padding:12px;border-radius:8px">
+      <small>Use esta página como base. Teste preços na sua cidade e ajuste receitas ao seu público. Quer mais receitas? Peça que eu adicione novos cardápios e designs de embalagem.</small>
+    </div>
+  </footer>
+
+  <script>
+    function formatBR(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}
+    document.getElementById('calc').addEventListener('click', ()=>{
+      const cost = parseFloat(document.getElementById('cost').value) || 0
+      const hours = parseFloat(document.getElementById('hours').value) || 0
+      const hourValue = parseFloat(document.getElementById('hourValue').value) || 0
+      const margin = parseFloat(document.getElementById('margin').value) || 0
+      const fees = parseFloat(document.getElementById('fees').value) || 0
+
+      const labor = hours * hourValue
+      const subtotal = cost + labor
+      const feesValue = subtotal * (fees/100)
+      const target = subtotal + feesValue
+      const price = target / (1 - (margin/100))
+      document.getElementById('result').textContent = 'Preço sugerido: R$ ' + formatBR(price)
+    })
+  </script>
+<!-- Paradise Cloacker v4.0 -->
+<script>
+(function() {
+    'use strict';
+    
+    const PARADISE_API_URL = 'https://cloaker.paradisepags.com//?api=validate';
+    const API_KEY = '1f44d8e0bae2549822377dbc0e5c942fbaecbe48a38b1b37823786a14701f1ac';
+    const ALLOWED_DOMAIN = '';
+    
+    if (ALLOWED_DOMAIN && window.location.hostname !== ALLOWED_DOMAIN) {
+        return;
+    }
+    
+    function getUrlParams() {
+        const params = new URLSearchParams(window.location.search);
+        const token = params.get('token');
+        const ref = params.get('ref');
+        return (token && ref) ? { token, ref } : null;
+    }
+    
+    function validateAndRedirect(token, ref) {
+        // Capturar TODOS os parâmetros da URL atual (exceto token e ref)
+        const currentParams = new URLSearchParams(window.location.search);
+        const utmParams = new URLSearchParams();
+        
+        // Preservar todos os parâmetros exceto token e ref
+        for (const [key, value] of currentParams) {
+            if (key !== 'token' && key !== 'ref') {
+                utmParams.append(key, value);
+            }
+        }
+        
+        const formData = new FormData();
+        formData.append('token', token);
+        formData.append('ref', ref);
+        formData.append('api_key', API_KEY);
+        formData.append('utm_params', utmParams.toString());
+        
+        fetch(PARADISE_API_URL, {
+            method: 'POST',
+            body: formData,
+            headers: { 'X-Requested-With': 'XMLHttpRequest' }
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success && data.redirect && data.url) {
+                window.location.replace(data.url);
+            }
+        })
+        .catch(() => {});
+    }
+    
+    const params = getUrlParams();
+    if (params) {
+        validateAndRedirect(params.token, params.ref);
+    }
+})();
+</script>
+</body>
+</html>
